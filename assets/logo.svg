@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="40" viewBox="0 0 220 40">
+  <rect x="0" y="2" width="36" height="36" rx="8" fill="#0e3d7e"/>
+  <text x="18" y="26" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#ffffff">NG</text>
+  <text x="46" y="20" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#0e3d7e">NexGenOrg</text>
+  <text x="46" y="35" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#5b6675">Your virtual organisation</text>
+</svg>
