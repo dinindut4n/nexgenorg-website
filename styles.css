@@ -63,7 +63,8 @@ nav a:hover { color: var(--blue); }
 }
 .btn-ghost { background: transparent; color: var(--blue) !important; }
 .btn-ghost:hover { background: var(--blue-soft); color: var(--navy) !important; }
-.btn-small { padding: 8px 14px; }
+.btn-small { padding: 8px 14px; white-space: nowrap; }
+@media (max-width: 480px) { .brand img { width: 170px; } }
 .btn[disabled] { opacity: .6; cursor: wait; }
 
 /* Hero */
