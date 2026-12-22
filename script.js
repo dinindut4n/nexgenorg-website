@@ -17,13 +17,13 @@
 
     if (!form.checkValidity()) {
       form.reportValidity();
-      show("Please fill in the required fields.", false);
+      show("Please complete the required fields.", false);
       return;
     }
 
     var endpoint = (window.NEXGENORG_CONFIG || {}).formEndpoint;
     if (!endpoint) {
-      show("The form isn't connected yet. Please try again soon.", false);
+      show("Our request form isn't open just yet. Please try again shortly.", false);
       return;
     }
 
@@ -39,10 +39,10 @@
     fetch(endpoint, { method: "POST", mode: "no-cors", body: data })
       .then(function () {
         form.reset();
-        show("Thank you — we'll be in touch soon.", true);
+        show("Thank you. We've received your request and will be in touch soon.", true);
       })
       .catch(function () {
-        show("Sorry, something went wrong. Please try again.", false);
+        show("Sorry, something went wrong. Please try again in a moment.", false);
       })
       .finally(function () {
         button.disabled = false;
