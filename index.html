@@ -4,154 +4,239 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>NexGenOrg — Your virtual organisation</title>
-  <meta name="description" content="NexGenOrg gives your leadership team a virtual organisation of AI bots for finance, sales, marketing, HR and IT. Bots recommend; your people approve.">
+  <meta name="description" content="NexGenOrg gives your leadership team a virtual organisation of AI executives for finance, sales, marketing, people and IT. Bots recommend; your people approve.">
   <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <header class="site-header">
     <div class="wrap header-row">
-      <a href="#top" class="brand" aria-label="NexGenOrg home"><img src="assets/logo.svg" alt="NexGenOrg — Your virtual organisation" width="220" height="40"></a>
-      <nav aria-label="Main">
-        <a href="#how">How it works</a>
+      <a href="#top" class="brand" aria-label="NexGenOrg home">
+        <img src="assets/icon.svg" alt="" width="36" height="36">
+        <span>NexGenOrg</span>
+      </a>
+      <nav class="pill-nav" aria-label="Main">
+        <a href="#paths">Paths</a>
         <a href="#team">The team</a>
+        <a href="#how">How it works</a>
         <a href="#trust">Safeguards</a>
-        <a href="#demo" class="btn btn-small">Request a demo</a>
       </nav>
+      <a href="#demo" class="btn btn-glow btn-small">Let's talk</a>
     </div>
   </header>
 
   <main id="top">
-    <section class="hero">
+    <!-- HERO -->
+    <section class="hero dark">
+      <div class="glow glow-a" aria-hidden="true"></div>
+      <div class="glow glow-b" aria-hidden="true"></div>
       <div class="wrap hero-grid">
         <div>
           <p class="eyebrow">Your virtual organisation</p>
-          <h1>A full back office of AI bots, working for your leadership team.</h1>
-          <p class="lead">NexGenOrg gives your CEO, CFO, sales, marketing, people and IT leaders a team of bots that
-            prepare the work, check it against your own business rules and explain what they found.
-            <strong>Bots recommend; your people approve.</strong></p>
+          <h1>Run your company with an <span class="grad">AI leadership team</span></h1>
+          <p class="lead">A CEO bot and five AI executives — finance, sales, marketing, people and IT — that prepare the
+            work, check it against <em>your</em> rules and tell you what matters.
+            <strong>Bots recommend. Your people approve.</strong></p>
           <div class="hero-actions">
-            <a href="#demo" class="btn">Request a demo</a>
-            <a href="#how" class="btn btn-ghost">See how it works</a>
+            <a href="#demo" class="btn btn-glow">Request a demo <span aria-hidden="true">→</span></a>
+            <a href="#paths" class="btn btn-outline">Choose your path</a>
           </div>
         </div>
-        <figure class="org" aria-label="Organisation chart: the CEO bot leads the CFO, Sales, Marketing, HR and IT bots; the CFO bot runs P2P, O2C, Payroll, R2R and FP&amp;A bots.">
-          <div class="org-node org-ceo">CEO</div>
-          <div class="org-row">
-            <div class="org-node org-lead">CFO</div>
-            <div class="org-node">Sales</div>
-            <div class="org-node">Marketing</div>
-            <div class="org-node">HR</div>
-            <div class="org-node">IT</div>
+
+        <div class="mockups" aria-label="Illustration of NexGenOrg screens with sample data">
+          <div class="mock mock-main">
+            <div class="mock-bar"><span></span><span></span><span></span><em>CEO summary · sample data</em></div>
+            <h3>This week at a glance</h3>
+            <ul class="mock-list">
+              <li><b class="dot dot-blue"></b><span><strong>CFO</strong> Cash position steady; 3 supplier invoices waiting for your approval.</span></li>
+              <li><b class="dot dot-cyan"></b><span><strong>CSO</strong> Pipeline up on last month; two deals need a decision.</span></li>
+              <li><b class="dot dot-violet"></b><span><strong>CMO</strong> Campaign drafts checked against brand rules.</span></li>
+              <li><b class="dot dot-amber"></b><span><strong>CPO</strong> Two roles open; onboarding on track.</span></li>
+            </ul>
           </div>
-          <div class="org-row org-finance">
-            <div class="org-node org-small">P2P</div>
-            <div class="org-node org-small">O2C</div>
-            <div class="org-node org-small">Payroll</div>
-            <div class="org-node org-small">R2R</div>
-            <div class="org-node org-small">FP&amp;A</div>
+          <div class="mock mock-float mock-approve">
+            <p class="mock-label">Needs your approval</p>
+            <p class="mock-big">3</p>
+            <div class="mock-btns"><span class="mb mb-yes">Approve</span><span class="mb">Review</span></div>
           </div>
-          <figcaption>The finance team reports to the CFO bot; every executive's summary goes to the CEO.</figcaption>
-        </figure>
+          <div class="mock mock-float mock-ask">
+            <p class="mock-label">Ask the Analyst</p>
+            <p class="mock-q">"Why did costs rise in March?"</p>
+          </div>
+        </div>
       </div>
     </section>
 
+    <!-- STATS STRIP -->
+    <section class="stats" aria-label="NexGenOrg at a glance">
+      <div class="wrap stats-row">
+        <div class="stat"><span class="stat-num">6</span><span class="stat-txt">AI executives,<br>CEO included</span></div>
+        <div class="stat"><span class="stat-num">1</span><span class="stat-txt">rulebook built<br>for each client</span></div>
+        <div class="stat"><span class="stat-num">0</span><span class="stat-txt">payments made<br>without a person</span></div>
+        <div class="stat"><span class="stat-num">100%</span><span class="stat-txt">of your data<br>kept apart</span></div>
+      </div>
+    </section>
+
+    <!-- CHOOSE YOUR PATH -->
+    <section id="paths" class="section cream">
+      <div class="wrap">
+        <p class="kicker">Choose your path</p>
+        <h2 class="center">Who do you want to become?</h2>
+        <div class="paths">
+          <article class="path path-a">
+            <p class="path-no">Path 01</p>
+            <h3>Become an <span class="grad">AI-first CEO</span></h3>
+            <p>For founders and CEOs who want the whole business in one view, without chasing five departments for updates.</p>
+            <h4>You get</h4>
+            <ul class="ticks">
+              <li>A written executive summary whenever you ask for it</li>
+              <li>Every executive's highlights in one place</li>
+              <li>The decisions that need you — and only those</li>
+              <li>Plain-English answers to "why?"</li>
+            </ul>
+            <p class="outcome"><strong>Outcome:</strong> you lead on facts, not on chasing reports.</p>
+          </article>
+          <article class="path path-b">
+            <p class="path-no">Path 02</p>
+            <h3>Give every leader <span class="grad grad-warm">a team</span></h3>
+            <p>For CFOs, sales, marketing, people and IT leaders who want the groundwork done before they sit down.</p>
+            <h4>You get</h4>
+            <ul class="ticks">
+              <li>An overview page for your own area</li>
+              <li>Work prepared and checked against your company's rules</li>
+              <li>Exceptions flagged, with the reason why</li>
+              <li>An analyst that answers questions on your area only</li>
+            </ul>
+            <p class="outcome"><strong>Outcome:</strong> less admin, faster and better-informed decisions.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- MANIFESTO -->
+    <section class="manifesto dark">
+      <div class="wrap">
+        <p>We don't replace your leaders.<br>We give them <span class="grad">a team that does the groundwork.</span></p>
+      </div>
+    </section>
+
+    <!-- MEET THE TEAM -->
+    <section id="team" class="section cream">
+      <div class="wrap">
+        <p class="kicker">Meet the team</p>
+        <h2 class="center">Your AI leadership team</h2>
+        <p class="section-lead center">Every client gets the same line-up. Each executive has its own overview page and shares a summary with the CEO.</p>
+        <div class="team">
+          <article class="member member-ceo">
+            <div class="avatar">CEO</div>
+            <h3>The CEO bot</h3>
+            <p class="role">Chief of staff to your CEO</p>
+            <ul><li>Talks to its five direct reports</li><li>Writes the executive summary on demand</li></ul>
+          </article>
+          <article class="member">
+            <div class="avatar a-blue">CFO</div>
+            <h3>Finance</h3>
+            <p class="role">Reports to your CFO</p>
+            <ul><li>Finance overview and exceptions</li><li>Approvals prepared, never made</li></ul>
+          </article>
+          <article class="member">
+            <div class="avatar a-cyan">CSO</div>
+            <h3>Sales</h3>
+            <p class="role">Reports to your CSO</p>
+            <ul><li>Pipeline and forecast view</li><li>Deals that need a decision</li></ul>
+          </article>
+          <article class="member">
+            <div class="avatar a-violet">CMO</div>
+            <h3>Marketing</h3>
+            <p class="role">Reports to your CMO</p>
+            <ul><li>Marketing activity overview</li><li>Brand rules checked automatically</li></ul>
+          </article>
+          <article class="member">
+            <div class="avatar a-amber">CPO</div>
+            <h3>People</h3>
+            <p class="role">Reports to your CPO</p>
+            <ul><li>HR and people overview</li><li>What needs attention this week</li></ul>
+          </article>
+          <article class="member">
+            <div class="avatar a-green">CTO</div>
+            <h3>IT</h3>
+            <p class="role">Reports to your CTO</p>
+            <ul><li>Systems and IT overview</li><li>Issues flagged early</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
     <section id="how" class="section">
       <div class="wrap">
-        <h2>How it works</h2>
-        <div class="cards three">
-          <article class="card">
-            <span class="step">1</span>
-            <h3>Connect your data</h3>
-            <p>Each client gets its own space and its own business rules: approval limits, policies and
-              thresholds set for how <em>your</em> company runs.</p>
+        <p class="kicker">How it works</p>
+        <h2 class="center big">Connect. Review. <span class="grad">Approve.</span></h2>
+        <div class="steps">
+          <article class="step-card">
+            <span class="step-no">01</span>
+            <h3>Connect</h3>
+            <p>You get your own private space and your own business rules: approval limits, policies and thresholds set for how your company runs.</p>
           </article>
-          <article class="card">
-            <span class="step">2</span>
-            <h3>The bots do the groundwork</h3>
-            <p>Specialist bots review invoices, collections, payroll, the ledger, forecasts, pipeline and more.
-              Each manager bot can question its own team before it reports.</p>
+          <article class="step-card">
+            <span class="step-no">02</span>
+            <h3>Review</h3>
+            <p>The bots do the groundwork and question each other before they report, so what reaches you is checked and explained.</p>
           </article>
-          <article class="card">
-            <span class="step">3</span>
-            <h3>Your leaders decide</h3>
-            <p>Every executive sees a dashboard of their own areas, and the CEO gets a written summary on demand.
-              Nothing is paid, posted or approved without a person.</p>
+          <article class="step-card">
+            <span class="step-no">03</span>
+            <h3>Approve</h3>
+            <p>Your people make every decision. Nothing is paid, posted or approved by a bot. Ever.</p>
           </article>
         </div>
       </div>
     </section>
 
-    <section id="team" class="section alt">
+    <!-- TICKER -->
+    <div class="ticker dark" aria-hidden="true">
+      <div class="ticker-track">
+        <span>Bots recommend</span><span>Humans approve</span><span>Your rules, not ours</span><span>Your data kept apart</span><span>Answers in plain English</span><span>Summaries on demand</span>
+        <span>Bots recommend</span><span>Humans approve</span><span>Your rules, not ours</span><span>Your data kept apart</span><span>Answers in plain English</span><span>Summaries on demand</span>
+      </div>
+    </div>
+
+    <!-- SAFEGUARDS -->
+    <section id="trust" class="section cream">
       <div class="wrap">
-        <h2>Meet the team</h2>
-        <p class="section-lead">Every client gets the same executive line-up, each with an overview page and a
-          summary shared with the CEO.</p>
-        <div class="cards five">
-          <article class="card"><h3>CFO</h3><p>Finance overview, backed by a full finance team.</p></article>
-          <article class="card"><h3>CSO</h3><p>Sales pipeline and forecasts.</p></article>
-          <article class="card"><h3>CMO</h3><p>Marketing activity and brand checks.</p></article>
-          <article class="card"><h3>CPO</h3><p>People and HR.</p></article>
-          <article class="card"><h3>CTO</h3><p>IT and systems.</p></article>
-        </div>
-
-        <h3 class="sub">The finance team</h3>
-        <div class="cards five">
-          <article class="card"><h4>P2P</h4><p>Purchase-to-pay: invoices and supplier payments, ready for approval.</p></article>
-          <article class="card"><h4>O2C</h4><p>Order-to-cash: billing, collections and overdue accounts.</p></article>
-          <article class="card"><h4>Payroll</h4><p>Pay runs checked before a person signs them off.</p></article>
-          <article class="card"><h4>R2R</h4><p>Record-to-report: journals proposed, never posted on their own.</p></article>
-          <article class="card"><h4>FP&amp;A</h4><p>Budgets, forecasts and variance explanations.</p></article>
-        </div>
-
-        <div class="callout">
-          <h3>Ask the Analyst</h3>
-          <p>Each executive can ask questions in plain English about their own areas — and only their own areas.</p>
+        <p class="kicker">Safeguards</p>
+        <h2 class="center">Built to be trusted</h2>
+        <div class="trust">
+          <article class="trust-card"><span class="ic" aria-hidden="true">✋</span><h3>Humans approve</h3><p>No bot can pay, post a journal or approve anything. The bots recommend and explain; your people decide.</p></article>
+          <article class="trust-card"><span class="ic" aria-hidden="true">⚙️</span><h3>Hard rules live in code</h3><p>Limits and policies are enforced by rules, not by the AI's judgement. The AI explains and handles the grey areas.</p></article>
+          <article class="trust-card"><span class="ic" aria-hidden="true">🔒</span><h3>Your data stays yours</h3><p>A dedicated Security bot checks that each client's data is kept apart, and each executive sees only their own areas.</p></article>
+          <article class="trust-card"><span class="ic" aria-hidden="true">📘</span><h3>Rules made for you</h3><p>Business rules are set per client, so the bots follow your policies — not a one-size-fits-all template.</p></article>
         </div>
       </div>
     </section>
 
-    <section id="trust" class="section">
-      <div class="wrap">
-        <h2>Built-in safeguards</h2>
-        <div class="cards two">
-          <article class="card">
-            <h3>Humans approve</h3>
-            <p>No bot can pay, post a journal or approve anything. The bots recommend and explain; your people decide.</p>
-          </article>
-          <article class="card">
-            <h3>Hard rules live in code</h3>
-            <p>Limits and policies are enforced by rules, not by the AI's judgement. The AI explains and handles the grey areas.</p>
-          </article>
-          <article class="card">
-            <h3>Your data stays yours</h3>
-            <p>A dedicated Security bot checks that each client's data is kept apart, and every executive sees only their own areas.</p>
-          </article>
-          <article class="card">
-            <h3>Rules made for you</h3>
-            <p>Business rules are set per client, so the bots follow your policies — not a one-size-fits-all template.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="demo" class="section alt">
+    <!-- DEMO -->
+    <section id="demo" class="section dark demo">
+      <div class="glow glow-c" aria-hidden="true"></div>
       <div class="wrap demo-grid">
         <div>
-          <h2>Request a demo</h2>
-          <p class="section-lead">We're onboarding a small number of early clients. Tell us about your
-            organisation and we'll show you NexGenOrg running on sample data.</p>
-          <ul class="ticks">
-            <li>A walkthrough of the CEO and executive dashboards</li>
+          <p class="eyebrow">Early access</p>
+          <h2>Let's build your <span class="grad">virtual organisation</span></h2>
+          <p class="lead">We're onboarding a small number of early clients. Tell us about your company and we'll show you NexGenOrg running on sample data.</p>
+          <ul class="ticks light">
+            <li>A walkthrough of the CEO and executive pages</li>
             <li>How your own business rules would be set up</li>
             <li>No commitment</li>
           </ul>
         </div>
-        <form id="demo-form" class="card form" novalidate>
-          <label>Full name<input name="name" autocomplete="name" required maxlength="100"></label>
-          <label>Work email<input name="email" type="email" autocomplete="email" required maxlength="200"></label>
-          <label>Company<input name="company" autocomplete="organization" required maxlength="150"></label>
-          <label>Your role<input name="role" autocomplete="organization-title" maxlength="100"></label>
+        <form id="demo-form" class="form" novalidate>
+          <div class="form-row">
+            <label>Full name<input name="name" autocomplete="name" required maxlength="100"></label>
+            <label>Work email<input name="email" type="email" autocomplete="email" required maxlength="200"></label>
+          </div>
+          <div class="form-row">
+            <label>Company<input name="company" autocomplete="organization" required maxlength="150"></label>
+            <label>Your role<input name="role" autocomplete="organization-title" maxlength="100"></label>
+          </div>
           <label>Company size
             <select name="size">
               <option value="">Choose…</option>
@@ -165,16 +250,18 @@
           <label>What would you like the bots to help with?<textarea name="message" rows="4" maxlength="2000"></textarea></label>
           <label class="hp" aria-hidden="true">Leave this empty<input name="website" tabindex="-1" autocomplete="off"></label>
           <label class="consent"><input type="checkbox" name="consent" required> I agree that NexGenOrg may contact me about this request. See the <a href="privacy.html">privacy notice</a>.</label>
-          <button type="submit" class="btn">Send request</button>
+          <button type="submit" class="btn btn-glow">Send request <span aria-hidden="true">→</span></button>
           <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
         </form>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
+  <a href="#demo" class="fab" aria-label="Request a demo">Request a demo</a>
+
+  <footer class="site-footer dark">
     <div class="wrap footer-row">
-      <img src="assets/icon.svg" alt="" width="32" height="32">
+      <a href="#top" class="brand"><img src="assets/icon.svg" alt="" width="32" height="32"><span>NexGenOrg</span></a>
       <p>© <span id="year">2026</span> NexGenOrg. Bots recommend; humans approve.</p>
       <a href="privacy.html">Privacy</a>
     </div>
