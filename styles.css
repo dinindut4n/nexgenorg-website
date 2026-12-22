@@ -67,6 +67,25 @@ p { margin: 0 0 1em; }
 .header-row { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 72px; }
 .brand { display: flex; align-items: center; gap: 10px; color: #fff; text-decoration: none; font-weight: 800; font-size: 1.15rem; letter-spacing: -0.01em; }
 .brand img { display: block; }
+
+/* Orbit-O wordmark: the O of "Org" is an orbit with an agent travelling round it */
+.wordmark { font-size: 1.6rem; font-weight: 800; letter-spacing: -0.03em; line-height: 1; white-space: nowrap; color: #fff; }
+.brand-small .wordmark { font-size: 1.3rem; }
+.orbit-o {
+  display: inline-block; position: relative;
+  width: 0.74em; height: 0.74em; margin: 0 0.04em 0 0.05em;
+  border: 0.12em solid var(--cyan); border-radius: 50%;
+  box-sizing: border-box;
+}
+.orbit-path { position: absolute; inset: -0.06em; animation: orbit 5s linear infinite; }
+.orbit-dot {
+  position: absolute; top: 0; left: 50%;
+  width: 0.26em; height: 0.26em; border-radius: 50%;
+  background: var(--amber); transform: translate(-50%, -50%);
+  box-shadow: 0 0 0 0.05em var(--ink);
+}
+@keyframes orbit { to { transform: rotate(360deg); } }
+.brand:hover .orbit-path { animation-duration: 1.6s; }
 .pill-nav {
   display: flex; gap: 4px; padding: 5px;
   background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.1); border-radius: 999px;
@@ -290,6 +309,7 @@ h2.big { font-size: clamp(2.4rem, 5vw, 4rem); font-weight: 900; text-transform: 
 .site-footer { padding: 32px 0; border-top: 1px solid rgba(255,255,255,.08); }
 .footer-row { display: flex; align-items: center; gap: 18px; }
 .footer-row p { margin: 0; flex: 1; color: #8c98ae; font-size: .92rem; }
+@media (max-width: 560px) { .footer-row { flex-wrap: wrap; } .footer-row p { flex-basis: 100%; order: 3; } }
 .site-footer a { color: #c9d3e6; }
 
 /* Simple page (privacy) */
@@ -326,6 +346,7 @@ h2.big { font-size: clamp(2.4rem, 5vw, 4rem); font-weight: 900; text-transform: 
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .ticker-track, .mock-float { animation: none; }
+  .ticker-track, .mock-float, .orbit-path { animation: none; }
+  .orbit-path { transform: rotate(45deg); }
   .btn, .member { transition: none; }
 }

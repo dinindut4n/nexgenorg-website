@@ -5,16 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>NexGenOrg — Your virtual organisation</title>
   <meta name="description" content="NexGenOrg gives your leadership team a virtual organisation of AI executives for finance, sales, marketing, people and IT. Bots recommend; your people approve.">
-  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/orbit-icon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <header class="site-header">
     <div class="wrap header-row">
-      <a href="#top" class="brand" aria-label="NexGenOrg home">
-        <img src="assets/icon.svg" alt="" width="36" height="36">
-        <span>NexGenOrg</span>
-      </a>
+      <a href="#top" class="brand" aria-label="NexGenOrg home"><span class="wordmark" aria-hidden="true">NexGen<span class="orbit-o"><span class="orbit-path"><span class="orbit-dot"></span></span></span>rg</span></a>
       <nav class="pill-nav" aria-label="Main">
         <a href="#paths">Paths</a>
         <a href="#team">The team</a>
@@ -249,7 +246,7 @@
           </label>
           <label>What would you like the bots to help with?<textarea name="message" rows="4" maxlength="2000"></textarea></label>
           <label class="hp" aria-hidden="true">Leave this empty<input name="website" tabindex="-1" autocomplete="off"></label>
-          <label class="consent"><input type="checkbox" name="consent" required> I agree that NexGenOrg may contact me about this request. See the <a href="privacy.html">privacy notice</a>.</label>
+          <label class="consent"><input type="checkbox" name="consent" required> <span>I agree that NexGenOrg may contact me about this request. See the <a href="privacy.html">privacy notice</a>.</span></label>
           <button type="submit" class="btn btn-glow">Send request <span aria-hidden="true">→</span></button>
           <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
         </form>
@@ -261,7 +258,7 @@
 
   <footer class="site-footer dark">
     <div class="wrap footer-row">
-      <a href="#top" class="brand"><img src="assets/icon.svg" alt="" width="32" height="32"><span>NexGenOrg</span></a>
+      <a href="#top" class="brand brand-small" aria-label="NexGenOrg"><span class="wordmark" aria-hidden="true">NexGen<span class="orbit-o"><span class="orbit-path"><span class="orbit-dot"></span></span></span>rg</span></a>
       <p>© <span id="year">2026</span> NexGenOrg. Bots recommend; humans approve.</p>
       <a href="privacy.html">Privacy</a>
     </div>
